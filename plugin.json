@@ -1,0 +1,47 @@
+{
+  "name": "Grainz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Gnfx",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "GRAINZ",
+  "knobs": [
+    {
+      "parameter": 1,
+      "label": "Kind A"
+    },
+    {
+      "parameter": 5,
+      "label": "Depth"
+    },
+    {
+      "parameter": 4,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 7,
+      "label": "Size"
+    },
+    {
+      "parameter": 3,
+      "label": "Morph"
+    },
+    {
+      "parameter": 6,
+      "label": "Rate"
+    }
+  ],
+  "file32": "VST/grainz-arm32.so",
+  "file64": "VST/grainz-arm64.so",
+  "description": "Chorus, flanger, tremolo and more, all made of grains",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
